@@ -1,0 +1,6 @@
+Ссылки на различные ресурсы по тематике PowerBI.
+
+
+
+Неофициальное, открытое методическое пособие к программе Power BI и надстройкам над Excel Power Query и Power Pivot
+https://github.com/power-bi/Power-BI-Hands-On-Labs
